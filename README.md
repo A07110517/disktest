@@ -292,7 +292,7 @@ rm /Users/shareit/AI/disktest/usb_expansion_checker.py
 
 ## 更新日志
 
-### v1.0 (2024)
+### v1.0 (2026)
 - 初始版本发布
 - 支持完整/快速扩容检测
 - 支持读写速度测试
